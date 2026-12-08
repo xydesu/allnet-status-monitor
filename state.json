@@ -5,78 +5,71 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:07.889367+00:00"
+      "checked_at": "2026-12-08T22:28:52.451537+00:00"
     },
     "https://maimaidx.jp/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:07.372520+00:00"
+      "checked_at": "2026-12-08T22:28:51.942505+00:00"
     },
     "https://new.chunithm-net.com/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:07.067199+00:00"
+      "checked_at": "2026-12-08T22:28:51.592810+00:00"
     },
     "https://chunithm-net-eng.com/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:07.107178+00:00"
+      "checked_at": "2026-12-08T22:28:51.669469+00:00"
     },
     "https://ongeki-net.com/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:07.327446+00:00"
+      "checked_at": "2026-12-08T22:28:51.907545+00:00"
     },
     "https://my-aime.net/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:06.732811+00:00"
+      "checked_at": "2026-12-08T22:28:51.312894+00:00"
     },
     "https://maimai.sega.jp/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:06.250780+00:00"
+      "checked_at": "2026-12-08T22:28:50.886953+00:00"
     },
     "https://maimai.sega.com/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:06.657439+00:00"
+      "checked_at": "2026-12-08T22:28:51.204682+00:00"
     },
     "https://chunithm.sega.com/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:06.491730+00:00"
+      "checked_at": "2026-12-08T22:28:51.224932+00:00"
     },
     "https://chunithm.sega.jp/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:06.252589+00:00"
+      "checked_at": "2026-12-08T22:28:50.905136+00:00"
     },
     "https://ongeki.sega.jp/": {
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "checked_at": "2026-12-08T11:20:06.235842+00:00"
+      "checked_at": "2026-12-08T22:28:50.970360+00:00"
     }
   },
   "history": {
     "https://maimaidx-eng.com/": [
-      {
-        "t": 1794887783,
-        "ms": 2107,
-        "ok": true,
-        "code": 200,
-        "err": "ok"
-      },
       {
         "t": 1794919513,
         "ms": 1819,
@@ -489,16 +482,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
+      },
+      {
+        "t": 1796768930,
+        "ms": 1984,
+        "ok": true,
+        "code": 200,
+        "err": "ok"
       }
     ],
     "https://maimaidx.jp/": [
-      {
-        "t": 1794887783,
-        "ms": 965,
-        "ok": false,
-        "code": 503,
-        "err": "maintenance"
-      },
       {
         "t": 1794919513,
         "ms": 813,
@@ -911,16 +904,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
+      },
+      {
+        "t": 1796768930,
+        "ms": 1486,
+        "ok": true,
+        "code": 200,
+        "err": "ok"
       }
     ],
     "https://new.chunithm-net.com/": [
-      {
-        "t": 1794887783,
-        "ms": 1624,
-        "ok": false,
-        "code": 503,
-        "err": "maintenance"
-      },
       {
         "t": 1794919513,
         "ms": 980,
@@ -1333,16 +1326,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
+      },
+      {
+        "t": 1796768930,
+        "ms": 1125,
+        "ok": true,
+        "code": 200,
+        "err": "ok"
       }
     ],
     "https://chunithm-net-eng.com/": [
-      {
-        "t": 1794887783,
-        "ms": 610,
-        "ok": false,
-        "code": 503,
-        "err": "maintenance"
-      },
       {
         "t": 1794919513,
         "ms": 827,
@@ -1755,16 +1748,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
+      },
+      {
+        "t": 1796768930,
+        "ms": 1200,
+        "ok": true,
+        "code": 200,
+        "err": "ok"
       }
     ],
     "https://ongeki-net.com/": [
-      {
-        "t": 1794887783,
-        "ms": 219,
-        "ok": false,
-        "code": 0,
-        "err": "conn_refused"
-      },
       {
         "t": 1794919513,
         "ms": 387,
@@ -2177,16 +2170,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
-      }
-    ],
-    "https://my-aime.net/": [
+      },
       {
-        "t": 1794887783,
-        "ms": 850,
+        "t": 1796768930,
+        "ms": 1438,
         "ok": true,
         "code": 200,
         "err": "ok"
-      },
+      }
+    ],
+    "https://my-aime.net/": [
       {
         "t": 1794919513,
         "ms": 852,
@@ -2599,16 +2592,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
-      }
-    ],
-    "https://maimai.sega.jp/": [
+      },
       {
-        "t": 1794887783,
-        "ms": 911,
+        "t": 1796768930,
+        "ms": 849,
         "ok": true,
         "code": 200,
         "err": "ok"
-      },
+      }
+    ],
+    "https://maimai.sega.jp/": [
       {
         "t": 1794919513,
         "ms": 563,
@@ -3021,16 +3014,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
-      }
-    ],
-    "https://maimai.sega.com/": [
+      },
       {
-        "t": 1794887783,
-        "ms": 635,
+        "t": 1796768930,
+        "ms": 424,
         "ok": true,
         "code": 200,
         "err": "ok"
-      },
+      }
+    ],
+    "https://maimai.sega.com/": [
       {
         "t": 1794919513,
         "ms": 747,
@@ -3443,16 +3436,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
-      }
-    ],
-    "https://chunithm.sega.com/": [
+      },
       {
-        "t": 1794887783,
-        "ms": 760,
+        "t": 1796768930,
+        "ms": 745,
         "ok": true,
         "code": 200,
         "err": "ok"
-      },
+      }
+    ],
+    "https://chunithm.sega.com/": [
       {
         "t": 1794919513,
         "ms": 761,
@@ -3865,16 +3858,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
-      }
-    ],
-    "https://chunithm.sega.jp/": [
+      },
       {
-        "t": 1794887783,
-        "ms": 419,
+        "t": 1796768930,
+        "ms": 758,
         "ok": true,
         "code": 200,
         "err": "ok"
-      },
+      }
+    ],
+    "https://chunithm.sega.jp/": [
       {
         "t": 1794919513,
         "ms": 539,
@@ -4287,16 +4280,16 @@
         "ok": true,
         "code": 200,
         "err": "ok"
-      }
-    ],
-    "https://ongeki.sega.jp/": [
+      },
       {
-        "t": 1794887783,
-        "ms": 506,
+        "t": 1796768930,
+        "ms": 447,
         "ok": true,
         "code": 200,
         "err": "ok"
-      },
+      }
+    ],
+    "https://ongeki.sega.jp/": [
       {
         "t": 1794919513,
         "ms": 638,
@@ -4709,106 +4702,113 @@
         "ok": true,
         "code": 200,
         "err": "ok"
+      },
+      {
+        "t": 1796768930,
+        "ms": 505,
+        "ok": true,
+        "code": 200,
+        "err": "ok"
       }
     ]
   },
   "diagnostics": {
     "https://maimaidx-eng.com/": {
-      "last_success_at": "2026-12-08T11:20:07.889367+00:00",
+      "last_success_at": "2026-12-08T22:28:52.451537+00:00",
       "last_failure_at": "2026-12-07T11:39:45.011766+00:00",
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 108,
+      "total_checks": 156,
+      "successful_checks": 109,
       "recent_uptime_percent": 90.0,
       "sample_count": 60
     },
     "https://maimaidx.jp/": {
-      "last_success_at": "2026-12-08T11:20:07.372520+00:00",
+      "last_success_at": "2026-12-08T22:28:51.942505+00:00",
       "last_failure_at": "2026-12-06T20:54:37.993651+00:00",
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 65,
-      "recent_uptime_percent": 76.7,
+      "total_checks": 156,
+      "successful_checks": 66,
+      "recent_uptime_percent": 78.3,
       "sample_count": 60
     },
     "https://new.chunithm-net.com/": {
-      "last_success_at": "2026-12-08T11:20:07.067199+00:00",
+      "last_success_at": "2026-12-08T22:28:51.592810+00:00",
       "last_failure_at": "2026-12-06T20:54:38.666491+00:00",
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 54,
-      "recent_uptime_percent": 68.3,
+      "total_checks": 156,
+      "successful_checks": 55,
+      "recent_uptime_percent": 70.0,
       "sample_count": 60
     },
     "https://chunithm-net-eng.com/": {
-      "last_success_at": "2026-12-08T11:20:07.107178+00:00",
+      "last_success_at": "2026-12-08T22:28:51.669469+00:00",
       "last_failure_at": "2026-12-06T20:54:37.963355+00:00",
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 63,
-      "recent_uptime_percent": 48.3,
+      "total_checks": 156,
+      "successful_checks": 64,
+      "recent_uptime_percent": 50.0,
       "sample_count": 60
     },
     "https://ongeki-net.com/": {
-      "last_success_at": "2026-12-08T11:20:07.327446+00:00",
+      "last_success_at": "2026-12-08T22:28:51.907545+00:00",
       "last_failure_at": "2026-12-06T20:54:37.962394+00:00",
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 52,
-      "recent_uptime_percent": 86.7,
+      "total_checks": 156,
+      "successful_checks": 53,
+      "recent_uptime_percent": 88.3,
       "sample_count": 60
     },
     "https://my-aime.net/": {
-      "last_success_at": "2026-12-08T11:20:06.732811+00:00",
+      "last_success_at": "2026-12-08T22:28:51.312894+00:00",
       "last_failure_at": "2026-11-14T20:40:37.873079+00:00",
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 68,
+      "total_checks": 156,
+      "successful_checks": 69,
       "recent_uptime_percent": 100.0,
       "sample_count": 60
     },
     "https://maimai.sega.jp/": {
-      "last_success_at": "2026-12-08T11:20:06.250780+00:00",
+      "last_success_at": "2026-12-08T22:28:50.886953+00:00",
       "last_failure_at": null,
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 155,
+      "total_checks": 156,
+      "successful_checks": 156,
       "recent_uptime_percent": 100.0,
       "sample_count": 60
     },
     "https://maimai.sega.com/": {
-      "last_success_at": "2026-12-08T11:20:06.657439+00:00",
+      "last_success_at": "2026-12-08T22:28:51.204682+00:00",
       "last_failure_at": null,
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 155,
+      "total_checks": 156,
+      "successful_checks": 156,
       "recent_uptime_percent": 100.0,
       "sample_count": 60
     },
     "https://chunithm.sega.com/": {
-      "last_success_at": "2026-12-08T11:20:06.491730+00:00",
+      "last_success_at": "2026-12-08T22:28:51.224932+00:00",
       "last_failure_at": null,
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 155,
+      "total_checks": 156,
+      "successful_checks": 156,
       "recent_uptime_percent": 100.0,
       "sample_count": 60
     },
     "https://chunithm.sega.jp/": {
-      "last_success_at": "2026-12-08T11:20:06.252589+00:00",
+      "last_success_at": "2026-12-08T22:28:50.905136+00:00",
       "last_failure_at": null,
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 155,
+      "total_checks": 156,
+      "successful_checks": 156,
       "recent_uptime_percent": 100.0,
       "sample_count": 60
     },
     "https://ongeki.sega.jp/": {
-      "last_success_at": "2026-12-08T11:20:06.235842+00:00",
+      "last_success_at": "2026-12-08T22:28:50.970360+00:00",
       "last_failure_at": null,
       "consecutive_failures": 0,
-      "total_checks": 155,
-      "successful_checks": 155,
+      "total_checks": 156,
+      "successful_checks": 156,
       "recent_uptime_percent": 100.0,
       "sample_count": 60
     }
