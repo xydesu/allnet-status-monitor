@@ -1,65 +1,25 @@
 {
   "system_name": "ALL.Net Sentinel Telemetry",
   "version": "2.4.0",
-  "updated_at": "2026-12-20T21:40:14.999104+00:00",
+  "updated_at": "2026-12-21T00:45:02.811811+00:00",
   "probe_region": "GitHub Cloud (US-East)",
   "summary": {
     "total": 11,
     "evaluable_total": 11,
-    "online": 7,
-    "offline": 4,
+    "online": 11,
+    "offline": 0,
     "geo_blocked": 0,
-    "uptime_percent": 63.6,
-    "raw_uptime_percent": 63.6,
-    "adjusted_uptime_percent": 63.6,
-    "current_availability_percent": 63.6,
+    "uptime_percent": 100.0,
+    "raw_uptime_percent": 100.0,
+    "adjusted_uptime_percent": 100.0,
+    "current_availability_percent": 100.0,
     "historical_uptime_percent": 93.5,
     "is_preliminary": false,
-    "avg_healthy_latency_ms": 697,
+    "avg_healthy_latency_ms": 1089,
     "probe_region": "GitHub Cloud (US-East)",
-    "status_text": "4 個站點異常，0 個站點探測受阻"
+    "status_text": "全數在線"
   },
   "incidents": [
-    {
-      "timestamp": "2026-12-19T20:29:19.941572+00:00",
-      "url": "https://chunithm-net-eng.com/",
-      "name": "CHUNITHM-NET (國際版)",
-      "from_online": true,
-      "to_online": false,
-      "status_code": 503,
-      "error_type": "maintenance",
-      "reason": "伺服器回報服務維護中 (Service Temporarily Unavailable)"
-    },
-    {
-      "timestamp": "2026-12-19T20:29:19.941572+00:00",
-      "url": "https://ongeki-net.com/",
-      "name": "O.N.G.E.K.I. (音擊 NET)",
-      "from_online": true,
-      "to_online": false,
-      "status_code": 503,
-      "error_type": "maintenance",
-      "reason": "伺服器回報服務維護中 (Service Temporarily Unavailable)"
-    },
-    {
-      "timestamp": "2026-12-19T23:20:27.978084+00:00",
-      "url": "https://maimaidx.jp/",
-      "name": "maimai DX (日本版 NET)",
-      "from_online": false,
-      "to_online": true,
-      "status_code": 200,
-      "error_type": "ok",
-      "reason": "服務正常回應"
-    },
-    {
-      "timestamp": "2026-12-19T23:20:27.978084+00:00",
-      "url": "https://new.chunithm-net.com/",
-      "name": "CHUNITHM-NET (日本版)",
-      "from_online": false,
-      "to_online": true,
-      "status_code": 200,
-      "error_type": "ok",
-      "reason": "服務正常回應"
-    },
     {
       "timestamp": "2026-12-19T23:20:27.978084+00:00",
       "url": "https://chunithm-net-eng.com/",
@@ -119,6 +79,46 @@
       "status_code": 503,
       "error_type": "maintenance",
       "reason": "伺服器回報服務維護中 (Service Temporarily Unavailable)"
+    },
+    {
+      "timestamp": "2026-12-21T00:45:00.196595+00:00",
+      "url": "https://maimaidx.jp/",
+      "name": "maimai DX (日本版 NET)",
+      "from_online": false,
+      "to_online": true,
+      "status_code": 200,
+      "error_type": "ok",
+      "reason": "服務正常回應"
+    },
+    {
+      "timestamp": "2026-12-21T00:45:00.196595+00:00",
+      "url": "https://new.chunithm-net.com/",
+      "name": "CHUNITHM-NET (日本版)",
+      "from_online": false,
+      "to_online": true,
+      "status_code": 200,
+      "error_type": "ok",
+      "reason": "服務正常回應"
+    },
+    {
+      "timestamp": "2026-12-21T00:45:00.196595+00:00",
+      "url": "https://chunithm-net-eng.com/",
+      "name": "CHUNITHM-NET (國際版)",
+      "from_online": false,
+      "to_online": true,
+      "status_code": 200,
+      "error_type": "ok",
+      "reason": "服務正常回應"
+    },
+    {
+      "timestamp": "2026-12-21T00:45:00.196595+00:00",
+      "url": "https://ongeki-net.com/",
+      "name": "O.N.G.E.K.I. (音擊 NET)",
+      "from_online": false,
+      "to_online": true,
+      "status_code": 200,
+      "error_type": "ok",
+      "reason": "服務正常回應"
     }
   ],
   "services": [
@@ -130,18 +130,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 1580,
-      "checked_at": "2026-12-20T21:40:14.388532+00:00",
+      "elapsed_ms": 2137,
+      "checked_at": "2026-12-21T00:45:02.356766+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 1391,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 1877,
@@ -554,14 +547,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 2137,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:14.388532+00:00",
+        "last_success_at": "2026-12-21T00:45:02.356766+00:00",
         "last_failure_at": "2026-12-13T16:06:08.957628+00:00",
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 142,
+        "total_checks": 191,
+        "successful_checks": 143,
         "recent_uptime_percent": 90.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -575,21 +575,14 @@
       "name": "maimai DX (日本版 NET)",
       "category": "🎮 玩家數據服務 (NET)",
       "strict_200": false,
-      "is_online": false,
-      "status_code": 503,
-      "reason": "Service Temporarily Unavailable",
-      "elapsed_ms": 570,
-      "checked_at": "2026-12-20T21:40:13.373267+00:00",
-      "error_type": "maintenance",
-      "error_detail": "伺服器回報服務維護中 (Service Temporarily Unavailable)",
+      "is_online": true,
+      "status_code": 200,
+      "reason": "OK",
+      "elapsed_ms": 1561,
+      "checked_at": "2026-12-21T00:45:01.775886+00:00",
+      "error_type": "ok",
+      "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 1126,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 1557,
@@ -1002,14 +995,21 @@
           "ok": false,
           "code": 503,
           "err": "maintenance"
+        },
+        {
+          "t": 1797813900,
+          "ms": 1561,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T18:15:18.734223+00:00",
+        "last_success_at": "2026-12-21T00:45:01.775886+00:00",
         "last_failure_at": "2026-12-20T21:40:13.373267+00:00",
-        "consecutive_failures": 1,
-        "total_checks": 190,
-        "successful_checks": 94,
+        "consecutive_failures": 0,
+        "total_checks": 191,
+        "successful_checks": 95,
         "recent_uptime_percent": 86.7,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -1023,21 +1023,14 @@
       "name": "CHUNITHM-NET (日本版)",
       "category": "🎮 玩家數據服務 (NET)",
       "strict_200": false,
-      "is_online": false,
-      "status_code": 503,
-      "reason": "Service Temporarily Unavailable",
-      "elapsed_ms": 1140,
-      "checked_at": "2026-12-20T21:40:13.942784+00:00",
-      "error_type": "maintenance",
-      "error_detail": "伺服器回報服務維護中 (Service Temporarily Unavailable)",
+      "is_online": true,
+      "status_code": 200,
+      "reason": "OK",
+      "elapsed_ms": 1547,
+      "checked_at": "2026-12-21T00:45:01.759359+00:00",
+      "error_type": "ok",
+      "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 892,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 1430,
@@ -1450,14 +1443,21 @@
           "ok": false,
           "code": 503,
           "err": "maintenance"
+        },
+        {
+          "t": 1797813900,
+          "ms": 1547,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T14:04:19.274867+00:00",
+        "last_success_at": "2026-12-21T00:45:01.759359+00:00",
         "last_failure_at": "2026-12-20T21:40:13.942784+00:00",
-        "consecutive_failures": 2,
-        "total_checks": 190,
-        "successful_checks": 80,
+        "consecutive_failures": 0,
+        "total_checks": 191,
+        "successful_checks": 81,
         "recent_uptime_percent": 78.3,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -1471,21 +1471,14 @@
       "name": "CHUNITHM-NET (國際版)",
       "category": "🎮 玩家數據服務 (NET)",
       "strict_200": false,
-      "is_online": false,
-      "status_code": 503,
-      "reason": "Service Temporarily Unavailable",
-      "elapsed_ms": 542,
-      "checked_at": "2026-12-20T21:40:13.347001+00:00",
-      "error_type": "maintenance",
-      "error_detail": "伺服器回報服務維護中 (Service Temporarily Unavailable)",
+      "is_online": true,
+      "status_code": 200,
+      "reason": "OK",
+      "elapsed_ms": 1443,
+      "checked_at": "2026-12-21T00:45:01.656865+00:00",
+      "error_type": "ok",
+      "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 1013,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 1217,
@@ -1898,14 +1891,21 @@
           "ok": false,
           "code": 503,
           "err": "maintenance"
+        },
+        {
+          "t": 1797813900,
+          "ms": 1443,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T18:15:18.494437+00:00",
+        "last_success_at": "2026-12-21T00:45:01.656865+00:00",
         "last_failure_at": "2026-12-20T21:40:13.347001+00:00",
-        "consecutive_failures": 1,
-        "total_checks": 190,
-        "successful_checks": 92,
+        "consecutive_failures": 0,
+        "total_checks": 191,
+        "successful_checks": 93,
         "recent_uptime_percent": 86.7,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -1919,21 +1919,14 @@
       "name": "O.N.G.E.K.I. (音擊 NET)",
       "category": "🎮 玩家數據服務 (NET)",
       "strict_200": false,
-      "is_online": false,
-      "status_code": 503,
-      "reason": "Service Temporarily Unavailable",
-      "elapsed_ms": 506,
-      "checked_at": "2026-12-20T21:40:13.307507+00:00",
-      "error_type": "maintenance",
-      "error_detail": "伺服器回報服務維護中 (Service Temporarily Unavailable)",
+      "is_online": true,
+      "status_code": 200,
+      "reason": "OK",
+      "elapsed_ms": 1609,
+      "checked_at": "2026-12-21T00:45:01.827476+00:00",
+      "error_type": "ok",
+      "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 1025,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 1361,
@@ -2346,14 +2339,21 @@
           "ok": false,
           "code": 503,
           "err": "maintenance"
+        },
+        {
+          "t": 1797813900,
+          "ms": 1609,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T18:15:18.727864+00:00",
+        "last_success_at": "2026-12-21T00:45:01.827476+00:00",
         "last_failure_at": "2026-12-20T21:40:13.307507+00:00",
-        "consecutive_failures": 1,
-        "total_checks": 190,
-        "successful_checks": 81,
+        "consecutive_failures": 0,
+        "total_checks": 191,
+        "successful_checks": 82,
         "recent_uptime_percent": 86.7,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -2370,18 +2370,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 699,
-      "checked_at": "2026-12-20T21:40:13.508574+00:00",
+      "elapsed_ms": 1004,
+      "checked_at": "2026-12-21T00:45:01.213922+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 673,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 845,
@@ -2794,14 +2787,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 1004,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:13.508574+00:00",
+        "last_success_at": "2026-12-21T00:45:01.213922+00:00",
         "last_failure_at": "2026-11-14T20:40:37.873079+00:00",
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 103,
+        "total_checks": 191,
+        "successful_checks": 104,
         "recent_uptime_percent": 100.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -2818,18 +2818,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 486,
-      "checked_at": "2026-12-20T21:40:13.289487+00:00",
+      "elapsed_ms": 377,
+      "checked_at": "2026-12-21T00:45:00.584064+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 556,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 429,
@@ -3242,14 +3235,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 377,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:13.289487+00:00",
+        "last_success_at": "2026-12-21T00:45:00.584064+00:00",
         "last_failure_at": null,
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 190,
+        "total_checks": 191,
+        "successful_checks": 191,
         "recent_uptime_percent": 100.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -3266,18 +3266,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 492,
-      "checked_at": "2026-12-20T21:40:13.299590+00:00",
+      "elapsed_ms": 665,
+      "checked_at": "2026-12-21T00:45:00.882245+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 466,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 584,
@@ -3690,14 +3683,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 665,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:13.299590+00:00",
+        "last_success_at": "2026-12-21T00:45:00.882245+00:00",
         "last_failure_at": null,
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 190,
+        "total_checks": 191,
+        "successful_checks": 191,
         "recent_uptime_percent": 100.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -3714,18 +3714,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 599,
-      "checked_at": "2026-12-20T21:40:13.404963+00:00",
+      "elapsed_ms": 676,
+      "checked_at": "2026-12-21T00:45:00.893497+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 565,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 739,
@@ -4138,14 +4131,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 676,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:13.404963+00:00",
+        "last_success_at": "2026-12-21T00:45:00.893497+00:00",
         "last_failure_at": null,
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 190,
+        "total_checks": 191,
+        "successful_checks": 191,
         "recent_uptime_percent": 100.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -4162,18 +4162,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 537,
-      "checked_at": "2026-12-20T21:40:13.343978+00:00",
+      "elapsed_ms": 512,
+      "checked_at": "2026-12-21T00:45:00.729023+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 454,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 452,
@@ -4586,14 +4579,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 512,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:13.343978+00:00",
+        "last_success_at": "2026-12-21T00:45:00.729023+00:00",
         "last_failure_at": null,
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 190,
+        "total_checks": 191,
+        "successful_checks": 191,
         "recent_uptime_percent": 100.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
@@ -4610,18 +4610,11 @@
       "is_online": true,
       "status_code": 200,
       "reason": "OK",
-      "elapsed_ms": 486,
-      "checked_at": "2026-12-20T21:40:13.292796+00:00",
+      "elapsed_ms": 450,
+      "checked_at": "2026-12-21T00:45:00.666940+00:00",
       "error_type": "ok",
       "error_detail": "服務正常回應",
       "history": [
-        {
-          "t": 1795857305,
-          "ms": 498,
-          "ok": true,
-          "code": 200,
-          "err": "ok"
-        },
         {
           "t": 1795887373,
           "ms": 451,
@@ -5034,14 +5027,21 @@
           "ok": true,
           "code": 200,
           "err": "ok"
+        },
+        {
+          "t": 1797813900,
+          "ms": 450,
+          "ok": true,
+          "code": 200,
+          "err": "ok"
         }
       ],
       "diagnostics": {
-        "last_success_at": "2026-12-20T21:40:13.292796+00:00",
+        "last_success_at": "2026-12-21T00:45:00.666940+00:00",
         "last_failure_at": null,
         "consecutive_failures": 0,
-        "total_checks": 190,
-        "successful_checks": 190,
+        "total_checks": 191,
+        "successful_checks": 191,
         "recent_uptime_percent": 100.0,
         "sample_count": 60,
         "probe_type": "HTTP/HTTPS 標頭探測",
