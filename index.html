@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ALL.Net 音樂遊戲與 Aime 服務即時健康度與在線狀態監控面板。">
-  <title id="page-title">ALL.Net 服務在線狀態監控面板</title>
+  <meta name="description" content="[已封存] SEGA 已修復相關服務，ALL.Net 服務狀態監控面板已停止維護，僅保留最後快照紀錄。">
+  <title id="page-title">[已封存] ALL.Net 服務在線狀態監控面板</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -76,9 +76,21 @@
     </header>
 
     <main>
+      <aside class="archive-banner" role="note" aria-labelledby="archive-title">
+        <svg class="archive-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="5" rx="2"></rect>
+          <path d="M4 9v9a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9"></path>
+          <path d="M10 13h4"></path>
+        </svg>
+        <div class="archive-content">
+          <strong id="archive-title" class="archive-title">此專案已停止維護並封存</strong>
+          <p id="archive-desc" class="archive-desc">SEGA 已修復相關服務，本監控系統已停止定時巡檢，以下畫面僅顯示最後保留的歷史快照。</p>
+        </div>
+      </aside>
+
       <section class="hero" aria-labelledby="hero-title">
         <h1 id="hero-title" class="hero-headline">ALL.Net Telemetry</h1>
-        <p id="hero-lead-text" class="hero-lead">全天候即時監控 11 個 SEGA 音樂遊戲官方網站與 Aime 認證網路之在線狀態與延遲。</p>
+        <p id="hero-lead-text" class="hero-lead">歷史監控紀錄：曾追蹤 11 個 SEGA 音樂遊戲官方網站與 Aime 認證網路之在線狀態與延遲（現已停止維護並封存）。</p>
 
         <div class="summary-strip">
           <div class="summary-cell">
@@ -173,7 +185,7 @@
 
     <footer class="index-footer">
       <div class="footer-bar">
-        <div id="footer-system-text">ALL.Net NOC Sentinel • 每 60 秒自動輪詢 (下次更新：--s)</div>
+        <div id="footer-system-text">ALL.Net NOC Sentinel • 已停止維護並封存（歷史快照）</div>
         <div class="footer-links">
           <a href="https://github.com/xydesu/allnet-status-monitor" target="_blank" rel="noopener noreferrer" class="footer-repo-link" title="檢視 GitHub 原始碼庫">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -191,10 +203,12 @@
     // ── 多語言字典 (i18n) ──
     const I18N = {
       'zh-Hant': {
-        pageTitle: 'ALL.Net 服務在線狀態監控面板',
+        pageTitle: '[已封存] ALL.Net 服務在線狀態監控面板',
+        archiveTitle: '此專案已停止維護並封存',
+        archiveDesc: 'SEGA 已修復相關服務，本監控系統已停止定時巡檢，以下畫面僅顯示最後保留的歷史快照。',
         searchPlaceholder: '搜尋站點名稱或網址…',
         heroHeadline: 'ALL.Net Telemetry',
-        heroLead: '全天候即時監控 11 個 SEGA 音樂遊戲官方網站與 Aime 認證網路之在線狀態與延遲。',
+        heroLead: '歷史監控紀錄：曾追蹤 11 個 SEGA 音樂遊戲官方網站與 Aime 認證網路之在線狀態與延遲（現已停止維護並封存）。',
         labelUptime: '在線可用率 (扣除地區受阻)',
         labelUptimePreliminary: '在線可用率 (初探估算 · 扣除地區受阻)',
         labelUptimeStandard: '在線可用率 (扣除地區受阻)',
@@ -207,8 +221,7 @@
         catNet: '玩家數據服務 (Net)',
         catAime: '帳號與認證系統 (Aime)',
         catWeb: '遊戲官方網站 (Web)',
-        footerSystem: 'ALL.Net NOC Sentinel • 每 60 秒自動輪詢',
-        footerCountdown: ' (下次更新：%s秒後)',
+        footerSystem: 'ALL.Net NOC Sentinel • 已停止維護並封存（歷史快照）',
         footerUpdatePrefix: '快照時間: ',
         footerFetchError: '狀態同步失敗，顯示前次快照',
         incidentFound: '偵測到 %d 個服務站點回應異常或受阻，請點擊篩選以排查問題。',
@@ -255,10 +268,12 @@
         sparklineLast: '最新記錄：'
       },
       'en': {
-        pageTitle: 'ALL.Net Service Status Sentinel',
+        pageTitle: '[Archived] ALL.Net Service Status Sentinel',
+        archiveTitle: 'This project is unmaintained and archived',
+        archiveDesc: 'SEGA has fixed their services. Automated checks have stopped, and this page displays the final archived snapshot.',
         searchPlaceholder: 'Search service or URL…',
         heroHeadline: 'ALL.Net Telemetry',
-        heroLead: 'Continuous real-time health telemetry across 11 SEGA rhythm game platforms and Aime networks.',
+        heroLead: 'Archived telemetry log covering 11 SEGA rhythm game platforms and Aime networks (maintenance stopped).',
         labelUptime: 'Availability (Excl. Blocked)',
         labelUptimePreliminary: 'Availability (Preliminary · Excl. Blocked)',
         labelUptimeStandard: 'Availability (Excl. Blocked)',
@@ -271,8 +286,7 @@
         catNet: 'Player Services (Net)',
         catAime: 'Authentication (Aime)',
         catWeb: 'Official Portals (Web)',
-        footerSystem: 'ALL.Net NOC Sentinel • Polling cycle 60s',
-        footerCountdown: ' (Next check in %ss)',
+        footerSystem: 'ALL.Net NOC Sentinel • Unmaintained & Archived (Static Snapshot)',
         footerUpdatePrefix: 'Snapshot: ',
         footerFetchError: 'Sync failed, displaying cached snapshot',
         incidentFound: '%d service endpoint(s) degraded or unreachable from probe region.',
@@ -319,10 +333,12 @@
         sparklineLast: 'Latest: '
       },
       'ja': {
-        pageTitle: 'ALL.Net サービス稼働状況モニター',
+        pageTitle: '[アーカイブ済み] ALL.Net サービス稼働状況モニター',
+        archiveTitle: 'このプロジェクトは保守を終了しアーカイブされました',
+        archiveDesc: 'SEGA が対象サービスを修正したため定期監視を停止しました。以下は最後に保存されたスナップショットです。',
         searchPlaceholder: 'サイト名やURLで検索…',
         heroHeadline: 'ALL.Net Telemetry',
-        heroLead: 'SEGA 音ゲー公式サイトおよび Aime 認証基盤の稼働状況と応答速度を24時間監視中。',
+        heroLead: '過去の監視記録：SEGA 音ゲー公式サイトおよび Aime 認証基盤の稼働履歴（保守終了・アーカイブ済み）。',
         labelUptime: '稼働率 (地域制限除外)',
         labelUptimePreliminary: '稼働率 (初探概算 · 地域制限除外)',
         labelUptimeStandard: '稼働率 (地域制限除外)',
@@ -335,8 +351,7 @@
         catNet: 'プレイヤーサービス (Net)',
         catAime: '認証基盤 (Aime)',
         catWeb: 'ゲーム公式サイト (Web)',
-        footerSystem: 'ALL.Net NOC Sentinel • 巡回周期 60秒',
-        footerCountdown: ' (次回更新: %s秒後)',
+        footerSystem: 'ALL.Net NOC Sentinel • 保守終了・アーカイブ済み（静的スナップショット）',
         footerUpdatePrefix: '最終更新: ',
         footerFetchError: '取得失敗、キャッシュ快照を表示中',
         incidentFound: '%d 件のサービスで地域制限または障害を検知しました。',
@@ -388,8 +403,6 @@
     let currentFilter = 'all';
     let currentSearchQuery = '';
     let latestData = null;
-    let pollIntervalSeconds = 60;
-    let secondsToNextPoll = pollIntervalSeconds;
     let isFetching = false;
 
     function setTextSafe(id, val) {
@@ -406,6 +419,8 @@
 
       const t = I18N[lang];
       setTextSafe('page-title', t.pageTitle);
+      setTextSafe('archive-title', t.archiveTitle);
+      setTextSafe('archive-desc', t.archiveDesc);
       const searchEl = document.getElementById('service-search');
       if (searchEl) searchEl.placeholder = t.searchPlaceholder;
 
@@ -423,6 +438,7 @@
       setTextSafe('cat-aime-title', t.catAime);
       setTextSafe('cat-web-title', t.catWeb);
       setTextSafe('incidents-title', t.incidentsTitle);
+      setTextSafe('footer-system-text', t.footerSystem);
 
       const langSelect = document.getElementById('lang-select');
       if (langSelect) langSelect.value = lang;
@@ -1133,7 +1149,6 @@
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         renderAll(data);
-        secondsToNextPoll = pollIntervalSeconds;
       } catch (err) {
         console.warn('載入 status.json 失敗，保留既有資料:', err);
         const footerUpdated = document.getElementById('footer-updated');
@@ -1155,20 +1170,6 @@
         loadStatus();
       });
     }
-
-    // ── 秒數倒數計時 ──
-    setInterval(() => {
-      secondsToNextPoll--;
-      if (secondsToNextPoll <= 0) {
-        secondsToNextPoll = pollIntervalSeconds;
-        loadStatus();
-      }
-      const t = I18N[currentLang];
-      const footerSys = document.getElementById('footer-system-text');
-      if (footerSys) {
-        footerSys.textContent = t.footerSystem + t.footerCountdown.replace('%s', secondsToNextPoll);
-      }
-    }, 1000);
 
     // ── 初始化 ──
     applyLanguage(currentLang);

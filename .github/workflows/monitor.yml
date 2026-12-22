@@ -1,15 +1,7 @@
 name: ALL.Net Status Sentinel & GitHub Pages Auto-Update
 
 on:
-  schedule:
-    # 每 10 分鐘自動檢測並更新一次 (UTC 時間)
-    - cron: '*/10 * * * *'
-  workflow_dispatch: # 支援在 GitHub 網頁上手動一鍵點擊立即更新
-  push:
-    branches: [ master, main ]
-    paths:
-      - 'config.json'
-      - 'monitor.py'
+  workflow_dispatch: # 專案已封存並停止自動排程，僅保留手動觸發
 
 permissions:
   contents: write

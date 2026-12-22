@@ -1,5 +1,7 @@
 # ALL<span>.</span>Net 服務在線狀態監控系統 (ALL<span>.</span>Net Status Monitor)
 
+> **已停止維護並封存 (Archived)**：SEGA 已修復相關服務，本專案自 2026-12-23 起停止維護並封存，不再進行定時監控與更新。現有 `status.json` 與 GitHub Pages 面板僅保留最後一次檢測快照（2026-12-22 UTC，11 個端點全數在線）作為歷史紀錄。
+
 針對 ALL<span>.</span>Net 旗下街機音樂遊戲（maimai DX、CHUNITHM、O.N.G.E.K.I.）個人數據服務 (NET)、官方網站與 Aime 認證平台開發的輕量化狀態監控工具。提供 Discord Webhook 結構化狀態推播與 GitHub Pages 靜態狀態儀表板。
 
 ---
@@ -8,8 +10,8 @@
 
 * **監控核心 (`monitor.py`)**：純 Python 3 標準函式庫實作，零外部相依。負責定時 HTTP/HTTPS 巡檢、狀態清洗、本機快取與資料序列化。
 * **Discord 通知**：透過 Webhook multipart/form-data 封裝本地專屬 Logo，發送具備可用率進度條、業務分組與異動醒目的 Rich Embed。
-* **靜態儀表板 (`index.html`)**：零前端框架，基於現代 CSS Tokens 與無障礙標準構建。支援深色/淺色模式切換、多語言（繁體中文 / 英文 / 日文）與非同步輪詢。
-* **雲端自動化 (`.github/workflows/monitor.yml`)**：GitHub Actions 每 10 分鐘自動巡檢、更新 `status.json` 並推播至 GitHub Pages。
+* **靜態儀表板 (`index.html`)**：零前端框架，基於現代 CSS Tokens 與無障礙標準構建。支援深色/淺色模式切換、多語言（繁體中文 / 英文 / 日文）與靜態快照讀取（封存後已停用自動輪詢）。
+* **雲端自動化 (`.github/workflows/monitor.yml`)**：原透過 GitHub Actions 每 10 分鐘自動巡檢、更新 `status.json` 並推播至 GitHub Pages；專案封存後已移除排程與 push 自動觸發，僅保留手動觸發設定。
 
 ---
 
@@ -114,7 +116,7 @@ python -m unittest discover tests
    * 名稱：`DISCORD_WEBHOOK_URL`
    * 數值：你的 Discord Webhook URL
 3. 進入 **Settings** > **Pages**，將 Build and deployment 來源設為 **Deploy from a branch**（分支選取 `master` 或 `main`，目錄為 `/ (root)`）。
-4. 內建之 `.github/workflows/monitor.yml` 會每 10 分鐘自動執行巡檢、更新 `status.json` 並推播至 GitHub Pages。
+4. 內建之 `.github/workflows/monitor.yml` 原為每 10 分鐘自動執行巡檢、更新 `status.json` 並推播至 GitHub Pages；本專案封存後已移除排程與 push 觸發器，僅保留 `workflow_dispatch` 手動觸發設定。
 
 ---
 
